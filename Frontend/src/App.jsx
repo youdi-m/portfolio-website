@@ -1,6 +1,6 @@
 import {Routes, Route} from 'react-router-dom'
 import Navbar from './components/navBar'
-import Home from './pages/Home'
+import Home from './pages/home'
 import Projects from './pages/projects'
 import Visualizer from './pages/visualizer'
 import Contact from './pages/contact'
