@@ -11,4 +11,10 @@ export default defineConfig({
   resolve: {
     dedupe: ['react', 'react-dom', 'react/jsx-runtime', 'react/jsx-dev-runtime'],
   },
+  server: {
+    watch: {
+      usePolling: true,
+      interval: 300,
+    },
+  },
 })
