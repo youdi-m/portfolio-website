@@ -9,7 +9,7 @@ const projects = [
     href: "",
     github: "https://github.com/youdi-m/WorkforceManagement",
     art: <TeamForgeArt />,
-    underConstruction: false,
+    underConstruction: true,
   },
   {
     title: "Alexandria",
@@ -43,9 +43,9 @@ export default function Home() {
           Hi, I'm Youssef Mehdi
         </h1>
         <p className="mt-6 max-w-2xl text-lg leading-relaxed">
-          I build full-stack web apps with React, .NET, and Spring. I started in
-          systems administration, so I care about how software runs in production,
-          not just how it looks.
+          I build full-stack web apps with React, Angular, .NET, and Spring. I work on projects
+          that I find are interesting to use or fun to make. I also have professional experience
+          in systems administration.
         </p>
         <div className="mt-8 flex flex-wrap gap-4">
           <a
@@ -76,14 +76,16 @@ export default function Home() {
       <h2 className="text-3xl font-bold text-text-h">About me</h2>
       <div className="mt-4 max-w-2xl space-y-4 text-lg leading-relaxed">
         <p>
-          I'm a software developer based in Windsor, Ontario, with a B.Sc. in
-          Computer Science from the University of Windsor. I started my career in
-          IT, managing Windows Server environments and supporting clients, and I'm
-          now focused on building web applications.
+          I'm a software developer based in southern Ontario, with a B.Sc. in
+          Computer Science from the University of Windsor and a Diploma in
+          Electromechanical Engineering from St. Clair College. I started my career in
+          IT, managing Windows and Linux Server environments while supporting various clients.
+          I currently maintain numerous applications and SQL servers for our clients while
+          building applications during my free time.
         </p>
         <p>
-          Today I work with a few different stacks and I've deployed I'm working
-          on getting them deployed. The projects below, TeamForge, Alexandria, and a DSA
+          I work with a few different stacks and I'm working on getting them deployed.
+          The projects below, TeamForge, Alexandria, and a DSA
           visualizer, are where I practice building complete systems, from the
           database and API to the interface.
         </p>
