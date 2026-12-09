@@ -108,6 +108,19 @@ export default function Home() {
         </div>
       </section>
 
+      {/* AI section */}
+      <section id="AI" className="py-10">
+        <h2 className="text-3xl font-bold text-text-h">My use of AI</h2>
+        <div className="mt-4 max-w-2xl space-y-4 text-lg leading-relaxed">
+          <p>
+            I use AI to speed up coding and research, not to replace my own judgment.
+            A capable software engineer understands how to design APIs and database schemas
+            around their intended use cases, debug existing code, and maintain what they
+            ship, not just generate new code.
+          </p>
+        </div>
+      </section>
+
       {/* contact section */}
       <section id="contact" className="py-10">
         <h2 className="text-3xl font-bold text-text-h">Contact me</h2>
